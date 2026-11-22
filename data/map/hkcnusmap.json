@@ -263,8 +263,7 @@
 {"code":"01405","name":"达势股份","us_code":"DPZ","us_name":"Domino's Pizza","basis":"达美乐中国特许经营","conf":"高"},
 {"code":"01415","name":"高伟电子","us_code":null,"us_name":null,"basis":"摄像头模组，美股无可比","conf":"N/A"},
 {"code":"01440","name":"应星控股","us_code":null,"us_name":null,"basis":"主业不清晰，不做映射","conf":"N/A"},
-{"code":"01448","name":"福寿园","us_code":"SCI","us_name":"Service Corporation International","basis":"殡葬服务","conf":"高"}
-
+{"code":"01448","name":"福寿园","us_code":"SCI","us_name":"Service Corporation International","basis":"殡葬服务","conf":"高"},
 {"code":"01456","name":"国联民生","us_code":"MS","us_name":"Morgan Stanley","basis":"券商","conf":"低"},
 {"code":"01458","name":"周黑鸭","us_code":null,"us_name":null,"basis":"卤味休闲食品，美股无可比","conf":"N/A"},
 {"code":"01468","name":"嘉高达资本","us_code":null,"us_name":null,"basis":"投资控股，主业不清晰","conf":"N/A"},
@@ -604,6 +603,6 @@
 {"code":"09992","name":"泡泡玛特","us_code":"MAT","us_name":"Mattel","basis":"潮玩与IP衍生品，仅弱对标","conf":"低"},
 {"code":"09993","name":"金辉控股","us_code":"DHI","us_name":"D.R. Horton","basis":"地产开发","conf":"低"},
 {"code":"09995","name":"荣昌生物","us_code":null,"us_name":null,"basis":"创新药ADC与融合蛋白，美股无可比","conf":"N/A"},
-{"code":"09996","name":"沛嘉医疗-B","us_code":"EW","us_name":"Edwards Lifesciences","basis":"心脏瓣膜与神经介入器械","conf":"低"},
+{"code":"09996","name":"沛嘉医疗-B","us_code":"EW","us_name":"Edwards Lifesciences","basis":"心脏瓣膜与神经介入器械","conf":"低"}
   ]
 }
