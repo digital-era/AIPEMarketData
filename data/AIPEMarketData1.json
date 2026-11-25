@@ -1,86 +1,78 @@
 [
     {
-        "Industry Name": "电网设备",
-        "Hot Frequency Index (%)": 10.71428571428571
-    },
-    {
-        "Industry Name": "专用设备",
-        "Hot Frequency Index (%)": 7.142857142857143
-    },
-    {
-        "Industry Name": "通用设备",
-        "Hot Frequency Index (%)": 7.142857142857143
-    },
-    {
-        "Industry Name": "光学光电子",
-        "Hot Frequency Index (%)": 7.142857142857143
-    },
-    {
-        "Industry Name": "服装家纺",
-        "Hot Frequency Index (%)": 7.142857142857143
-    },
-    {
-        "Industry Name": "汽车零部件",
-        "Hot Frequency Index (%)": 7.142857142857143
-    },
-    {
-        "Industry Name": "装修建材",
-        "Hot Frequency Index (%)": 3.571428571428572
-    },
-    {
-        "Industry Name": "影视院线",
-        "Hot Frequency Index (%)": 3.571428571428572
-    },
-    {
-        "Industry Name": "半导体",
-        "Hot Frequency Index (%)": 3.571428571428572
-    },
-    {
-        "Industry Name": "通信服务",
-        "Hot Frequency Index (%)": 3.571428571428572
-    },
-    {
-        "Industry Name": "炼化及贸易",
-        "Hot Frequency Index (%)": 3.571428571428572
-    },
-    {
-        "Industry Name": "白色家电",
-        "Hot Frequency Index (%)": 3.571428571428572
-    },
-    {
-        "Industry Name": "家居用品",
-        "Hot Frequency Index (%)": 3.571428571428572
-    },
-    {
         "Industry Name": "食品加工",
-        "Hot Frequency Index (%)": 3.571428571428572
+        "Hot Frequency Index (%)": 8.333333333333334
     },
     {
         "Industry Name": "饮料乳品",
-        "Hot Frequency Index (%)": 3.571428571428572
+        "Hot Frequency Index (%)": 8.333333333333334
+    },
+    {
+        "Industry Name": "电网设备",
+        "Hot Frequency Index (%)": 8.333333333333334
+    },
+    {
+        "Industry Name": "中药Ⅱ",
+        "Hot Frequency Index (%)": 8.333333333333334
+    },
+    {
+        "Industry Name": "通用设备",
+        "Hot Frequency Index (%)": 8.333333333333334
+    },
+    {
+        "Industry Name": "通信服务",
+        "Hot Frequency Index (%)": 4.166666666666667
+    },
+    {
+        "Industry Name": "工程机械",
+        "Hot Frequency Index (%)": 4.166666666666667
+    },
+    {
+        "Industry Name": "炼化及贸易",
+        "Hot Frequency Index (%)": 4.166666666666667
+    },
+    {
+        "Industry Name": "半导体",
+        "Hot Frequency Index (%)": 4.166666666666667
+    },
+    {
+        "Industry Name": "服装家纺",
+        "Hot Frequency Index (%)": 4.166666666666667
+    },
+    {
+        "Industry Name": "渔业",
+        "Hot Frequency Index (%)": 4.166666666666667
+    },
+    {
+        "Industry Name": "IT服务Ⅱ",
+        "Hot Frequency Index (%)": 4.166666666666667
+    },
+    {
+        "Industry Name": "家居用品",
+        "Hot Frequency Index (%)": 4.166666666666667
+    },
+    {
+        "Industry Name": "电力",
+        "Hot Frequency Index (%)": 4.166666666666667
+    },
+    {
+        "Industry Name": "调味发酵品Ⅱ",
+        "Hot Frequency Index (%)": 4.166666666666667
     },
     {
         "Industry Name": "商用车",
-        "Hot Frequency Index (%)": 3.571428571428572
+        "Hot Frequency Index (%)": 4.166666666666667
     },
     {
-        "Industry Name": "保险Ⅱ",
-        "Hot Frequency Index (%)": 3.571428571428572
+        "Industry Name": "纺织制造",
+        "Hot Frequency Index (%)": 4.166666666666667
     },
     {
         "Industry Name": "小家电",
-        "Hot Frequency Index (%)": 3.571428571428572
+        "Hot Frequency Index (%)": 4.166666666666667
     },
     {
         "Industry Name": "塑料",
-        "Hot Frequency Index (%)": 3.571428571428572
-    },
-    {
-        "Industry Name": "游戏Ⅱ",
-        "Hot Frequency Index (%)": 3.571428571428572
-    },
-    {
-        "Industry Name": "饰品",
-        "Hot Frequency Index (%)": 3.571428571428572
+        "Hot Frequency Index (%)": 4.166666666666667
     }
 ]
