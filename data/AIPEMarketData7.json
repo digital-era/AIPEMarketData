@@ -2839,13 +2839,13 @@
     },
     {
         "Date": "2026-11-25",
-        "Close_UDI": null,
-        "High": null,
-        "Low": null,
-        "Open": null,
-        "Percent": null,
-        "DA": null,
-        "YC": null,
+        "Close_UDI": 103.67,
+        "High": 104.1,
+        "Low": 103.55,
+        "Open": 103.86,
+        "Percent": -0.13,
+        "DA": 0.53,
+        "YC": 5.33,
         "Close_SZI": 3476.47
     }
 ]
