@@ -29748,5 +29748,22 @@
         "Percent_GDI": -0.06,
         "DA_GDI": 2.69,
         "YC_GDI": -13.53
+    },
+    {
+        "Date": "2026-12-14",
+        "Close_UDI": 105.92,
+        "High_UDI": 105.96,
+        "Low_UDI": 105.45,
+        "Open_UDI": 105.49,
+        "Percent_UDI": 0.39,
+        "DA_UDI": 0.48,
+        "YC_UDI": 7.62,
+        "Close_GDI": 3689.6,
+        "High_GDI": 3770.5,
+        "Low_GDI": 3675.8,
+        "Open_GDI": 3756.3,
+        "Percent_GDI": -1.45,
+        "DA_GDI": 2.53,
+        "YC_GDI": -14.78
     }
 ]
