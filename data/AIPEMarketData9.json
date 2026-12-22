@@ -1,39 +1,5 @@
 [
     {
-        "Date": "2025-12-18",
-        "Close_UDI": 98.43,
-        "High_UDI": 98.56,
-        "Low_UDI": 98.17,
-        "Open_UDI": 98.38,
-        "Percent_UDI": 0.06,
-        "DA_UDI": 0.4,
-        "YC_UDI": -10.02,
-        "Close_GDI": 4364.5,
-        "High_GDI": 4409.5,
-        "Low_GDI": 4338.0,
-        "Open_GDI": 4371.5,
-        "Percent_GDI": -0.21,
-        "DA_GDI": 1.63,
-        "YC_GDI": 63.53
-    },
-    {
-        "Date": "2025-12-19",
-        "Close_UDI": 98.6,
-        "High_UDI": 98.75,
-        "Low_UDI": 98.42,
-        "Open_UDI": 98.46,
-        "Percent_UDI": 0.17,
-        "DA_UDI": 0.34,
-        "YC_UDI": -9.86,
-        "Close_GDI": 4387.3,
-        "High_GDI": 4389.0,
-        "Low_GDI": 4336.3,
-        "Open_GDI": 4363.6,
-        "Percent_GDI": 0.52,
-        "DA_GDI": 1.21,
-        "YC_GDI": 64.38
-    },
-    {
         "Date": "2025-12-22",
         "Close_UDI": 98.29,
         "High_UDI": 98.73,
@@ -4282,5 +4248,22 @@
         "Percent_GDI": -1.52,
         "DA_GDI": 2.35,
         "YC_GDI": -15.05
+    },
+    {
+        "Date": "2026-12-21",
+        "Close_UDI": 106.16,
+        "High_UDI": 106.43,
+        "Low_UDI": 106.05,
+        "Open_UDI": 106.43,
+        "Percent_UDI": -0.12,
+        "DA_UDI": 0.36,
+        "YC_UDI": 7.86,
+        "Close_GDI": 3635.9,
+        "High_GDI": 3708.0,
+        "Low_GDI": 3628.8,
+        "Open_GDI": 3677.9,
+        "Percent_GDI": -1.14,
+        "DA_GDI": 2.15,
+        "YC_GDI": -16.02
     }
 ]
