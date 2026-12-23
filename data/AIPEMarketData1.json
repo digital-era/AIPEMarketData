@@ -1,46 +1,30 @@
 [
     {
         "Industry Name": "汽车零部件",
-        "Hot Frequency Index (%)": 10.66666666666667
-    },
-    {
-        "Industry Name": "软件开发",
-        "Hot Frequency Index (%)": 10.66666666666667
-    },
-    {
-        "Industry Name": "通用设备",
         "Hot Frequency Index (%)": 9.333333333333334
     },
     {
-        "Industry Name": "化学制品",
-        "Hot Frequency Index (%)": 4.0
+        "Industry Name": "软件开发",
+        "Hot Frequency Index (%)": 8.0
     },
     {
-        "Industry Name": "服装家纺",
-        "Hot Frequency Index (%)": 4.0
-    },
-    {
-        "Industry Name": "半导体",
-        "Hot Frequency Index (%)": 4.0
-    },
-    {
-        "Industry Name": "计算机设备",
-        "Hot Frequency Index (%)": 4.0
-    },
-    {
-        "Industry Name": "家电零部件Ⅱ",
-        "Hot Frequency Index (%)": 2.666666666666667
+        "Industry Name": "通用设备",
+        "Hot Frequency Index (%)": 8.0
     },
     {
         "Industry Name": "专用设备",
-        "Hot Frequency Index (%)": 2.666666666666667
+        "Hot Frequency Index (%)": 5.333333333333333
     },
     {
-        "Industry Name": "装修装饰Ⅱ",
-        "Hot Frequency Index (%)": 2.666666666666667
+        "Industry Name": "家电零部件Ⅱ",
+        "Hot Frequency Index (%)": 4.0
     },
     {
-        "Industry Name": "小家电",
+        "Industry Name": "酒店餐饮",
+        "Hot Frequency Index (%)": 4.0
+    },
+    {
+        "Industry Name": "农产品加工",
         "Hot Frequency Index (%)": 2.666666666666667
     },
     {
@@ -48,7 +32,39 @@
         "Hot Frequency Index (%)": 2.666666666666667
     },
     {
-        "Industry Name": "炼化及贸易",
+        "Industry Name": "家居用品",
+        "Hot Frequency Index (%)": 2.666666666666667
+    },
+    {
+        "Industry Name": "半导体",
+        "Hot Frequency Index (%)": 2.666666666666667
+    },
+    {
+        "Industry Name": "休闲食品",
+        "Hot Frequency Index (%)": 2.666666666666667
+    },
+    {
+        "Industry Name": "计算机设备",
+        "Hot Frequency Index (%)": 2.666666666666667
+    },
+    {
+        "Industry Name": "服装家纺",
+        "Hot Frequency Index (%)": 2.666666666666667
+    },
+    {
+        "Industry Name": "化学制品",
+        "Hot Frequency Index (%)": 2.666666666666667
+    },
+    {
+        "Industry Name": "工程机械",
+        "Hot Frequency Index (%)": 2.666666666666667
+    },
+    {
+        "Industry Name": "自动化设备",
+        "Hot Frequency Index (%)": 2.666666666666667
+    },
+    {
+        "Industry Name": "消费电子",
         "Hot Frequency Index (%)": 1.333333333333333
     },
     {
@@ -56,79 +72,7 @@
         "Hot Frequency Index (%)": 1.333333333333333
     },
     {
-        "Industry Name": "通信服务",
-        "Hot Frequency Index (%)": 1.333333333333333
-    },
-    {
-        "Industry Name": "工程机械",
-        "Hot Frequency Index (%)": 1.333333333333333
-    },
-    {
-        "Industry Name": "酒店餐饮",
-        "Hot Frequency Index (%)": 1.333333333333333
-    },
-    {
-        "Industry Name": "自动化设备",
-        "Hot Frequency Index (%)": 1.333333333333333
-    },
-    {
-        "Industry Name": "工程咨询服务Ⅱ",
-        "Hot Frequency Index (%)": 1.333333333333333
-    },
-    {
-        "Industry Name": "消费电子",
-        "Hot Frequency Index (%)": 1.333333333333333
-    },
-    {
-        "Industry Name": "通信设备",
-        "Hot Frequency Index (%)": 1.333333333333333
-    },
-    {
-        "Industry Name": "电力",
-        "Hot Frequency Index (%)": 1.333333333333333
-    },
-    {
-        "Industry Name": "农产品加工",
-        "Hot Frequency Index (%)": 1.333333333333333
-    },
-    {
-        "Industry Name": "商用车",
-        "Hot Frequency Index (%)": 1.333333333333333
-    },
-    {
-        "Industry Name": "旅游及景区",
-        "Hot Frequency Index (%)": 1.333333333333333
-    },
-    {
-        "Industry Name": "航运港口",
-        "Hot Frequency Index (%)": 1.333333333333333
-    },
-    {
-        "Industry Name": "其他电子Ⅱ",
-        "Hot Frequency Index (%)": 1.333333333333333
-    },
-    {
-        "Industry Name": "燃气Ⅱ",
-        "Hot Frequency Index (%)": 1.333333333333333
-    },
-    {
-        "Industry Name": "医疗器械",
-        "Hot Frequency Index (%)": 1.333333333333333
-    },
-    {
-        "Industry Name": "饮料乳品",
-        "Hot Frequency Index (%)": 1.333333333333333
-    },
-    {
-        "Industry Name": "个护用品",
-        "Hot Frequency Index (%)": 1.333333333333333
-    },
-    {
-        "Industry Name": "造纸",
-        "Hot Frequency Index (%)": 1.333333333333333
-    },
-    {
-        "Industry Name": "环境治理",
+        "Industry Name": "动物保健Ⅱ",
         "Hot Frequency Index (%)": 1.333333333333333
     },
     {
@@ -136,11 +80,55 @@
         "Hot Frequency Index (%)": 1.333333333333333
     },
     {
-        "Industry Name": "家居用品",
+        "Industry Name": "通信服务",
         "Hot Frequency Index (%)": 1.333333333333333
     },
     {
-        "Industry Name": "化学纤维",
+        "Industry Name": "通信设备",
+        "Hot Frequency Index (%)": 1.333333333333333
+    },
+    {
+        "Industry Name": "燃气Ⅱ",
+        "Hot Frequency Index (%)": 1.333333333333333
+    },
+    {
+        "Industry Name": "旅游及景区",
+        "Hot Frequency Index (%)": 1.333333333333333
+    },
+    {
+        "Industry Name": "化学原料",
+        "Hot Frequency Index (%)": 1.333333333333333
+    },
+    {
+        "Industry Name": "电力",
+        "Hot Frequency Index (%)": 1.333333333333333
+    },
+    {
+        "Industry Name": "医疗器械",
+        "Hot Frequency Index (%)": 1.333333333333333
+    },
+    {
+        "Industry Name": "炼化及贸易",
+        "Hot Frequency Index (%)": 1.333333333333333
+    },
+    {
+        "Industry Name": "造纸",
+        "Hot Frequency Index (%)": 1.333333333333333
+    },
+    {
+        "Industry Name": "房地产服务",
+        "Hot Frequency Index (%)": 1.333333333333333
+    },
+    {
+        "Industry Name": "装修装饰Ⅱ",
+        "Hot Frequency Index (%)": 1.333333333333333
+    },
+    {
+        "Industry Name": "白色家电",
+        "Hot Frequency Index (%)": 1.333333333333333
+    },
+    {
+        "Industry Name": "航运港口",
         "Hot Frequency Index (%)": 1.333333333333333
     },
     {
@@ -148,15 +136,15 @@
         "Hot Frequency Index (%)": 1.333333333333333
     },
     {
-        "Industry Name": "中药Ⅱ",
-        "Hot Frequency Index (%)": 1.333333333333333
-    },
-    {
-        "Industry Name": "房地产开发",
-        "Hot Frequency Index (%)": 1.333333333333333
-    },
-    {
         "Industry Name": "航空装备Ⅱ",
+        "Hot Frequency Index (%)": 1.333333333333333
+    },
+    {
+        "Industry Name": "商用车",
+        "Hot Frequency Index (%)": 1.333333333333333
+    },
+    {
+        "Industry Name": "油服工程",
         "Hot Frequency Index (%)": 1.333333333333333
     },
     {
@@ -164,7 +152,19 @@
         "Hot Frequency Index (%)": 1.333333333333333
     },
     {
-        "Industry Name": "休闲食品",
+        "Industry Name": "轨交设备Ⅱ",
+        "Hot Frequency Index (%)": 1.333333333333333
+    },
+    {
+        "Industry Name": "黑色家电",
+        "Hot Frequency Index (%)": 1.333333333333333
+    },
+    {
+        "Industry Name": "物流",
+        "Hot Frequency Index (%)": 1.333333333333333
+    },
+    {
+        "Industry Name": "农化制品",
         "Hot Frequency Index (%)": 1.333333333333333
     }
 ]
