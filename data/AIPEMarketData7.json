@@ -2828,6 +2828,17 @@
     },
     {
         "Date": "2026-12-28",
+        "Close_UDI": 106.4,
+        "High": 106.48,
+        "Low": 106.06,
+        "Open": 106.15,
+        "Percent": 0.32,
+        "DA": 0.4,
+        "YC": 8.11,
+        "Close_SZI": 3553.67
+    },
+    {
+        "Date": "2026-12-29",
         "Close_UDI": null,
         "High": null,
         "Low": null,
@@ -2835,6 +2846,6 @@
         "Percent": null,
         "DA": null,
         "YC": null,
-        "Close_SZI": 3553.67
+        "Close_SZI": 3562.502
     }
 ]
